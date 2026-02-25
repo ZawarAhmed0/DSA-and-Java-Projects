@@ -49,19 +49,6 @@ This project demonstrates core Java concepts including:
 
 ---
 
-## Screenshots
-
-> _Add your screenshots here after running the application._
->
-> Suggested screenshots:
-> 1. Welcome Screen (Opening)
-> 2. Product Selection Screen
-> 3. Foundation Variant Selection
-> 4. Lipstick Variant Selection
-> 5. Invoice / Bill Screen
-
----
-
 ## Tech Stack
 
 | Technology | Purpose |
@@ -211,9 +198,9 @@ This project is licensed under the MIT License — see the [LICENSE](LICENSE) fi
 
 ## Author
 
-**Ahmad**
+**ZawarAhmed0**
 
-- GitHub: [@YOUR_USERNAME](https://github.com/YOUR_USERNAME)
+- GitHub: [@ZawarAhmed0](https://github.com/ZawarAhmed0)
 
 ---
 
